@@ -68,5 +68,5 @@ npm run dev
 
 ***
 
-End point pada dapat dilihat pada file ini
+End point pada dapat dilihat pada file [ini](End-Point.md)
 

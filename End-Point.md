@@ -6,8 +6,8 @@ Segala end point yang ada dalam API
 
 ## Open end-point
 
-- [Login](): ``POST /user/login``
-- [Register](): ``POST /user/register``
+- [Login](end-point/Login-end-point.md): ``POST /user/login``
+- [Register](end-point/Register-end-point.md): ``POST /user/register``
 
 ## Auth end-point
 
