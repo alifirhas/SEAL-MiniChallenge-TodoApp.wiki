@@ -12,7 +12,7 @@ Segala end point yang ada dalam API
 ## Auth end-point
 
 #### Task
-- [Get task](): ``GET /task``
-- [Create task](): ``POST /task``
-- [Update task](): ``PUT /task:id``
-- [Delete task](): ``DELETE /task/:id``
+- [Get task](https://github.com/alifirhas/SEAL-MiniChallenge-TodoApp/wiki/Task-get-end-point): ``GET /task``
+- [Create task](https://github.com/alifirhas/SEAL-MiniChallenge-TodoApp/wiki/Task-post-end-point): ``POST /task``
+- [Update task](https://github.com/alifirhas/SEAL-MiniChallenge-TodoApp/wiki/Task-put-end-point): ``PUT /task:id``
+- [Delete task](https://github.com/alifirhas/SEAL-MiniChallenge-TodoApp/wiki/Task-delete-end-point): ``DELETE /task/:id``
