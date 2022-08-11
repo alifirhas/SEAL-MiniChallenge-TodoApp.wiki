@@ -6,8 +6,8 @@ Segala end point yang ada dalam API
 
 ## Open end-point
 
-- [Login](end-point/Login-end-point.md): ``POST /user/login``
-- [Register](end-point/Register-end-point.md): ``POST /user/register``
+- [Login](https://github.com/alifirhas/SEAL-MiniChallenge-TodoApp/wiki/Login-end-point): ``POST /user/login``
+- [Register](https://github.com/alifirhas/SEAL-MiniChallenge-TodoApp/wiki/Register-end-point): ``POST /user/register``
 
 ## Auth end-point
 

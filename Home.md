@@ -68,5 +68,5 @@ npm run dev
 
 ***
 
-End point pada dapat dilihat pada halaman [[end point|End-Point.md]]
+End point pada dapat dilihat pada halaman [end point](https://github.com/alifirhas/SEAL-MiniChallenge-TodoApp/wiki/End-Point)
 
