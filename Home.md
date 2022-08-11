@@ -55,15 +55,16 @@ SECRET_KEY = Hyem8kYLK6nHeyOoM58xjbHci1LmvogSVPGDJW5SQ399QaOicFUx6W3WwghhAK7iGMu
 
 ![image](https://user-images.githubusercontent.com/32509276/184086196-df343c4a-77d8-4317-8264-72977ae4b8c6.png)
 
-6. Kembali ke terminal yang dibuka pada langkah nomor 2, jalankan perintah dibawah untuk melakukan database migration
+6. Kembali ke terminal yang dibuka pada langkah nomor 2, jalankan perintah dibawah untuk melakukan database migration dan menjalankan server
 
 ```bash
 
-sequelize db:migrate
+npm run dev
 
 ```
 7. Kemudian cek pada localhost tabel yang telah dibuat
-![image](https://user-images.githubusercontent.com/32509276/184088045-7f65f59b-2ed6-45b7-ba69-c7e26b237193.png)
+![image](https://user-images.githubusercontent.com/32509276/184088695-36e50044-64f4-4808-a338-81218d9a5bf2.png)
+
 
 ***
 
