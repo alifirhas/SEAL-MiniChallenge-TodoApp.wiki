@@ -25,10 +25,8 @@ Digunakan untuk mengambil token login setelah registrasi
 
 ```json
 {
-{
 	"status": 200,
 	"token": "xxx"
-}
 }
 ```
 
