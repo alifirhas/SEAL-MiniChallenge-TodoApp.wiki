@@ -47,10 +47,7 @@ http://localhost:8080/task/1
 ```json
 {
     "status": 200,
-    "message": "Task berhasil diperbarui",
-    "task": [
-        1
-    ]
+    "message": "Task berhasil diperbarui"
 }
 ```
 
