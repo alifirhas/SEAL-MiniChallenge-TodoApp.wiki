@@ -56,3 +56,17 @@ http://localhost:8080/task/1
     error: error,
 }
 ```
+
+**Condition** : Jika id task tidak ditemukan
+
+**Code** : `400`
+
+**Content** :
+
+```json
+{
+    status: 400,
+    message: "Task tidak ditemukan"
+}
+```
+
