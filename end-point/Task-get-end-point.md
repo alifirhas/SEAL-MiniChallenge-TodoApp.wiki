@@ -51,27 +51,41 @@ http://localhost:8080/task?start_date=2022-08-10&end_date=2022-08-13
     "message": "Task berhasil diambil",
     "task": [
         {
-            "id": 1,
-            "name": "tugas aa",
+            "id": 5,
+            "name": "tugas bb",
             "desc": "tugas kk",
-            "status": false,
+            "status": true,
             "due_date": "2022-08-10T01:49:21.000Z",
             "due_time": null,
-            "createdAt": "2022-08-11T08:40:01.000Z",
-            "updatedAt": "2022-08-11T08:40:01.000Z",
-            "userId": 1
+            "createdAt": "2022-08-14T13:37:14.000Z",
+            "updatedAt": "2022-08-14T13:41:52.000Z",
+            "userId": 3,
+            "subtasks": [
+                {
+                    "id": 16,
+                    "name": "tugas asd",
+                    "desc": "tugas k12312k",
+                    "status": true,
+                    "due_date": "2022-08-10T01:49:21.000Z",
+                    "due_time": null,
+                    "createdAt": "2022-08-14T14:35:21.000Z",
+                    "updatedAt": "2022-08-14T14:37:49.000Z",
+                    "taskId": 5
+                }
+            ]
         },
         {
-            "id": 2,
-            "name": "tugas aa",
-            "desc": "tugas kk",
+            "id": 7,
+            "name": "halo",
+            "desc": "tes",
             "status": false,
-            "due_date": "2022-08-10T01:49:21.000Z",
+            "due_date": null,
             "due_time": null,
-            "createdAt": "2022-08-11T08:44:19.000Z",
-            "updatedAt": "2022-08-11T08:44:19.000Z",
-            "userId": 1
-        },
+            "createdAt": "2022-08-14T14:51:36.000Z",
+            "updatedAt": "2022-08-14T14:51:36.000Z",
+            "userId": 3,
+            "subtasks": []
+        }
     ]
 }
 ```
