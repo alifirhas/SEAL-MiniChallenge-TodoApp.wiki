@@ -16,3 +16,9 @@ Segala end point yang ada dalam API
 - [Create task](https://github.com/alifirhas/SEAL-MiniChallenge-TodoApp/wiki/Task-post-end-point): ``POST /task``
 - [Update task](https://github.com/alifirhas/SEAL-MiniChallenge-TodoApp/wiki/Task-put-end-point): ``PUT /task:id``
 - [Delete task](https://github.com/alifirhas/SEAL-MiniChallenge-TodoApp/wiki/Task-delete-end-point): ``DELETE /task/:id``
+
+#### Sub-Task
+
+- [Create sub-task](https://github.com/alifirhas/SEAL-MiniChallenge-TodoApp/wiki/subTask-post-end-point): ``POST /subtask``
+- [Update sub-task](https://github.com/alifirhas/SEAL-MiniChallenge-TodoApp/wiki/subTask-put-end-point): ``PUT /subtask:id``
+- [Delete sub-task](https://github.com/alifirhas/SEAL-MiniChallenge-TodoApp/wiki/subTask-delete-end-point): ``DELETE /subtask:id``
